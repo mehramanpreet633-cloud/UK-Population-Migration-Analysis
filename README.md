@@ -7,7 +7,7 @@ This project presents an interactive Excel dashboard analysing UK population and
 The dashboard explores population changes, births, deaths and migration patterns across England, Scotland, Wales and Northern Ireland.
 
 ## Dashboard Preview
-
+![UK Population and Migration Dashboard](Dashboard-Screenshot.png)
 Dashboard screenshot will be displayed here.
 
 ## Key Performance Indicators (KPIs)
